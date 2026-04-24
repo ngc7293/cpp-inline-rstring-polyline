@@ -1,0 +1,18 @@
+<idea-plugin>
+    <id>ca.davidbourgault.cppinlinerstring.polyline</id>
+    <name>C++ Polyline Opener</name>
+    <vendor url="https://davidbourgault.ca/">David Bourgault</vendor>
+
+    <description><![CDATA[
+    Detects encoded polylines in annotated raw string literals and offers a line marker to open them in a map viewer. To
+    annotate a raw string literal, use `R"polyline(...)polyline"`.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.clion</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <codeInsight.lineMarkerProvider language=""
+                                        implementationClass="ca.davidbourgault.cppinlinerstring.polyline.PolylineLineMarkerProvider"/>
+    </extensions>
+</idea-plugin>

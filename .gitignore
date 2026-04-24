@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+
+# Build files
+.intellijPlatform/
+.kotlin
+.gradle/
+build/
+
+# IDE files
+.claude/
+.idea/
